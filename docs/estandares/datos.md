@@ -35,13 +35,15 @@ tests/        pytest
 - Palabras clave en MAYÚSCULA, una cláusula por línea.
 - Siempre columnas explícitas; prohibido `SELECT *`.
 - Siempre alias con `AS`. Parámetros con `?`, nunca concatenar strings.
+- Usar CTEs (`WITH ... AS`) en lugar de subconsultas anidadas cuando haya más de una etapa.
 - Partidos sin jugar tienen goles `NULL`: se tratan explícitamente.
-- Consulta: máximo 25 líneas.
+- Consulta: máximo 40 líneas.
 
 ## Python
 
-- Type hints en funciones nuevas.
+- Type hints en funciones nuevas (usar `sqlite3.Connection` para `base`).
 - Docstring de una línea en funciones públicas.
+- Funciones públicas de consulta devuelven `list[tuple]` con orden determinista.
 - `pathlib.Path`, no concatenar rutas con strings.
 
 ## Tests
