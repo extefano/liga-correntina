@@ -10,3 +10,9 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `python liga.py`
+
+## Tabla de posiciones (implementada)
+
+- `sql/posiciones.sql` y `posiciones(base)` en `liga.py` calculan `(equipo, pj, pg, pe, pp, gf, gc, dg, pts)` con puntaje 3/1/0, excluyen partidos sin jugar (`NULL`) y ordenan por `pts DESC`, `dg DESC`, `gf DESC`, `equipo ASC`.
+- `python liga.py` imprime los goles por fecha y la tabla de posiciones formateada.
+- Tests unitarios: `python -m pytest -m "not e2e"` | E2E: `python -m pytest -m e2e`.
